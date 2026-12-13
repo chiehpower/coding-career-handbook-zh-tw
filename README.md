@@ -4,6 +4,8 @@ Shawn "swyx" Wang 所著 *The Coding Career Handbook*（程式職涯手冊）的
 
 這本書談的是工程師職涯裡「寫程式以外」的那一半：怎麼找到第一份工作、怎麼從初階升到資深，以及一路上用得到的原則、策略與戰術。作者在 2026 年 8 月把全書以 CC BY 4.0 開源，這個專案就是依據該授權翻譯的。
 
+**下載：[EPUB](https://github.com/chiehpower/coding-career-handbook-zh-tw/releases/latest/download/the-coding-career-handbook-zh-TW.epub) ｜ [PDF](https://github.com/chiehpower/coding-career-handbook-zh-tw/releases/latest/download/the-coding-career-handbook-zh-TW.pdf)**（[所有版本](https://github.com/chiehpower/coding-career-handbook-zh-tw/releases)），或直接從下方[目錄](#目錄)線上閱讀。
+
 - 原書網站：<https://learninpublic.org/>
 - 原始碼：<https://forge.smol.ai/swyx/codingcareer>
 
