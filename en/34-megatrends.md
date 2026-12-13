@@ -1,0 +1,80 @@
+# 29 Megatrends
+
+It can sometimes *feel* like we have reached a “steady state” in tech. This is known as [the End of History illusion](https://www.youtube.com/watch?v=XNbaR54Gpj4): the temptation to conclude that what you have today is the best possible outcome. This is often due to lack of imagination and sense of place in history, but also some deserved cynicism from seeing major failures and overhyped disappointments.
+
+The first thing to realize is that the tech “everybody” uses isn’t that old. The first web site was published in 1990. Git was released in 2005. Both iPhone and Android were launched in 2007. Both the modern serverless and container paradigms began in 2014. It is highly likely that someone is working on something *right now*, that will change the world not just in your lifetime, but in *less than a decade from today*.
+
+You don’t have to be *super* early to benefit from Megatrends. Sometimes you can just surf the wave of something much, much bigger than yourself. If it is just “obvious” (perhaps a loaded term) that something is a Big Deal, but on its way to be absolutely huge, you can gain a significant advantage by simply “living in the future”, [as Paul Graham puts it](http://www.paulgraham.com/startupideas.html), and building what’s missing. Developers and consumers, as a population, are much slower moving than you can be. Even “obvious” evolutions don’t happen overnight.
+
+Developers interact with Megatrends in two ways:
+
+- They fuel and profit from Megatrends by working on companies and products that reach the broader non-developer market. This has primarily financial benefits for the developer.
+- They are influenced by and contribute to Megatrends within the developer ecosystem itself. This has primarily career benefits for the developer.
+
+The trick, of course, is identifying what is or is not going to be a Megatrend.
+
+<a id="definitions-1"></a>
+
+## 29.1 Definitions
+
+[Blackrock defines](https://www.blackrock.com/sg/en/investment-ideas/themes/megatrends) Megatrends as “structural shifts that are longer term in nature and have irreversible consequences for the world around us.” If you visualize tech history as a series of S curves, as we have previously discussed, you can easily identify these Megatrends after the fact. Our task is to identify and act upon Megatrends while we are still in the middle of their evolution.
+
+The first and easiest feature to notice is that Megatrends are measured on the order of magnitude of **population percentages**. Smaller projects may use absolute numbers of downloads or signups or active users, their monthly or annual percentage growth, or some other [vanity metric](https://www.tableau.com/learn/articles/vanity-metrics). Most startups’ projections of [Total Addressable Market](https://en.wikipedia.org/wiki/Total_addressable_market) are complete pie in the sky - but it starts being real when complete strangers also start talking about adoption in terms of percentage TAM capture.
+
+**Momentum** of population capture is important. If you see the adoption go from 1% to 3% to 5% to 7% to 8%, it isn’t the end of things, but the trend is obviously in danger of petering out. Trends have been known to experience revival after a momentary pause; Eugene Wei has a great essay on this, calling them [Invisible Asymptotes](https://www.eugenewei.com/blog/2018/5/21/invisible-asymptotes), but identifying and breaking Invisible Asymptotes is out of scope of this book. For our purposes, we play in the kiddie pool of identifying Megatrends: **my advice is to look for double digit growth** in population adoption from year to year (viral megatrends), or look for trends that have **gone on for double digit years** (generational shifts). Population-scale movements are more like ocean liners than tugboats - once they commit to changing direction, they will probably keep moving in that direction for a long while. Long enough for you to jump on, get ahead, and invest at least part of your effort and career.
+
+I’ve mentioned the term “vanity metric”. That’s a slightly derogatory term - all metrics are imperfect, and the better framing is more that there is a hierarchy of metrics that matter. It’s easier to get signups than it is to get active users, and easier to get active users than paying users. But **one thing more valuable than money is time**. If your technology measures engagement in *hours per day* rather than monthly active usage (i.e. someone who uses it five minutes a month counts), then you have established a habit that is sticking, and is therefore more likely to be worth investing in. A popular way users self-describe this effect is that they are “living in” the tool.
+
+Megatrends are often tied to **generational shifts**. A newer generation will often opt to choose a slightly different way of doing the same thing that has existed before, and for some reason the later iteration will be the breakout technology instead. This will seem very puzzling to the older generation, who gripe and grumble that they were on to the hot new thing “before it was cool”. Newer generations do this partially to distance themselves from the past, but often also because **platform shifts** or new technologies enable things that just couldn’t be done before. For example:
+
+- the smartphone enabled location-aware apps like Uber
+- the Internet enabled infinite shelf space like Amazon
+- virtualization enabled cloud computing like AWS and Azure
+- the personal computer enabled spreadsheet applications like Excel
+
+This is why there is always oversize interest in future potential platform shifts like [audio](https://www.matthewball.vc/all/audiotech), [cryptocurrency](https://a16z.com/2020/04/30/crypto-fund-ii/), [virtual reality](https://en.wikipedia.org/wiki/Oculus_VR#Facebook_acquisition_and_chief_scientist_designation), [quantum supremacy](https://en.wikipedia.org/wiki/Quantum_supremacy) and [deep learning](https://www.youtube.com/watch?v=RM-Jtc2ryfM).
+
+The absence of any prior baggage also allows for skeuomorphisms (intentionally crafting the new thing to look like the analog of the old thing, to help intuition when transferring platforms) to eventually be abandoned in favor of “native” assumptions (throwing away all semblance of the old thing and leveraging the full capabilities of the new platform).
+
+Megatrends don’t just spread across time, but space as well. As [William Gibson](https://quoteinvestigator.com/2012/01/24/future-has-arrived/) observed, “**the future is here, it’s just not evenly distributed yet.**” Because so many startups start and prove themselves out in the US, and yet take many years before going abroad, the [Samwer Brothers](https://www.wired.co.uk/article/inside-the-clone-factory) have made a career starting clones of successful American startups in Europe and Asia. Chinese students in America have returned home as [Hai Gui](https://en.wikipedia.org/wiki/Haigui), setting up the “[YouTube of China](https://www.youku.com/)”, the “[Google of China](https://www.baidu.com/)”, the “[Amazon of China](https://www.alibaba.com/)”, the “[Expedia of China](https://www.ctrip.com/)”, the “[Uber of China](https://www.didiglobal.com/)”, and so on. The Indian Institutes of Technology have [an even closer bond](https://www.youtube.com/watch?v=v6q14yBlpjY) with American institutions. The founders of two generations of semiconductor titans, [Morris Chang of TSMC](https://en.wikipedia.org/wiki/Morris_Chang) and [Jensen Huang of Nvidia](https://en.wikipedia.org/wiki/Jensen_Huang), graduated from MIT and Stanford, had successful careers in the US, and returned home to Taiwan to start their empires. Even *within* a country there can be an advantage in importing the future - Governments, VC firms and investment banks are known for organizing inspiration trips from Silicon Valley to New York and back, and from every other city to tech hubs.
+
+As far as Developer Megatrends go, one pretty reliable metric is seeing **large companies** announce that they have adopted a certain technology. When you see [Airbnb announce that they have adopted TypeScript](https://www.youtube.com/watch?v=P-J9Eg7hJwE) or [Shopify moving to React Native](https://engineering.shopify.com/blogs/engineering/react-native-future-mobile-shopify), these are the end results of months, often years, of careful evaluation, and the investment of the equivalent of millions of dollars in developer hours. Even the announcements have to be carefully vetted by marketing and legal teams, considering the credibility impact of potentially reversing a very public decision. As much as your needs may not be the same as BigCos, endorsements from them do carry more weight as it means that the technology has been vetted for scale, they will contribute open source support, and the technology has formally become a job differentiator both on the recruiting and the prospective employee sides.
+
+<a id="examples-1"></a>
+
+## 29.2 Examples
+
+An example here might help. TypeScript is an example of a very clear developer Megatrend in the JavaScript ecosystem. You might personally dislike TypeScript, but if you make tools for developers, this audience is increasingly difficult to ignore. [Piecing together survey results](https://www.swyx.io/speaking/intro-to-typescript/), usage of TypeScript rose from 21% to 34% to 47% to 62% of all JavaScript developers from 2016-2019. Want to bet if it keeps rising in 2020 and beyond?
+
+I don’t know the developer ecosystem you work with as well as you do, so it is hard for me to give more examples that might connect. We can draw up similar numbers for Docker or Kubernetes or GitHub or StackOverflow.
+
+As an investor, former product manager, and prospective entrepreneur, I keep a list of more Megatrend examples in the consumer world, all software enabled:
+
+- **Gaming** is capturing a LOT more revenue and time than movies, music, TV, and literally any other form of entertainment. The definitive essay on this is Matthew Ball’s [7 Reasons Why Video Gaming Will Take Over](https://www.matthewball.vc/all/7reasonsgaming) - I’ll just refer you to it rather than rehash his points.
+
+  ```
+    ![Gaming industry vs Music industry](../assets/images/strategy/mattballgames.png){fig-alt="Stacked area charts comparing global consumer spending outside China: video games rise to about 100 billion dollars by 2019, led by mobile, while recorded music peaks near 42 billion dollars in the mid-1990s, declines, and partly recovers through streaming."}
+  ```
+- The **Creator Economy** is enabling more people to make a living becoming teachers and content creators by building the payment rails and storefronts for all kinds of creators. It might have started with Patreon and Kickstarter, but now dedicated platforms are rising up for everything from [podcasts](https://medium.com/@awilkinson/howard-stern-is-getting-ripped-off-1b721cc2f3f2) to [newsletters](https://substack.com/) to [video courses](https://teachable.com/) to [adult content](https://onlyfans.com/) to, yes, [ebooks](http://gumroad.com/) like the one you’re reading now :) By cutting out the gatekeepers (universities, tv networks, book publishers, etc), a lot more diverse, niche interests can find an audience, and consumers can directly support creators without a large chunk of money going to middlemen just because.
+- The **No Code/Robotic Process Automation** trend is helping non-developers create commodity software. The fact is the world’s demand for software and automation (100% of the population) greatly exceeds the available supply of developers (0.4% of the population), and a lot of these needs don’t actually require custom, handcrafted code. So both [No Code players and RPA providers](https://www.swyx.io/writing/no-code-rpa/) are finding a great deal of traction by making it a lot easier to bypass hiring a developer to create standard sites, apps and workflows.
+- **Remote Work** - this was already a Megatrend before Covid-19, but of course all software that supports Remote Work is in extreme demand. In particular, real-time collaboration is now a table-stakes feature of most B2B software.
+- **Privacy** is increasingly a differentiating feature all on its own. European GDPR requirements aside, startups like [Fathom](https://usefathom.com/), [Fastmail](https://www.fastmail.com/), and [Hey](https://hey.com/) can now credibly compete with the likes of Facebook and Google by simply promising not to compromise on user privacy. Snapchat, of course, got its initial traction thanks to ephemeral posting. [DuckDuckGo is growing 50% annually](https://duckduckgo.com/traffic), and is at 1.5% of Google search traffic. What does a more privacy conscious internet look like 20 years from now?
+
+Software isn’t everything; there are a good deal more interesting “hard” technology trends like the renewed Space Race, Quantum Computing, Carbon Capture, and Plant Based Meat. But, as a rule, bytes are easier to manipulate than atoms, and the majority of developers are better served staying in the software domain, especially in their early career.
+
+<a id="building-your-list-of-megatrends"></a>
+
+## 29.3 Building Your List of Megatrends
+
+It matters more that you build the habit of looking out for Megatrends, than agreeing on my specific list of Megatrends (here are [some](https://www.zukunftsinstitut.de/index.php?id=1532) [others](https://dcgross.com/2020-startup-themes), by the way - your list needs to involve your filter on the world, or it just grows out of control). You also don’t have to go from 0% to 100% right away - approach this like you would a scientific hypothesis. Be on the lookout for the next big thing, put out some feelers, and if you see some success, spend more time on it, repeat. The beauty of Megatrends is that you do have time to test and observe, so long as you are committed to moving *fast* once you’re sure.
+
+> Any time you can think of something that is possible this year and wasn’t possible last year, you should pay attention. You may have the seed of a great startup idea. This is especially true if next year will be too late. **When you can say “I am sure this is going to happen, I’m just not sure if we’ll be the ones to do it”, that’s a good sign.** - [Sam Altman on Idea Generation](https://blog.samaltman.com/idea-generation)
+
+One final observation. Even trend watchers often underestimate the sheer scale and magnitude of Megatrends. It is very common to feel like you already missed the boat, because you are more attuned to developments than the general population:
+
+- When Tim Sweeney started Epic Games in 1991, he “[had a sinking feeling it was too late](https://www.youtube.com/watch?v=cldkL157x_o)” to start a game dev company. Today, Unreal Engine and Fortnite are undisputed kings of the game dev world.
+- When Marc Andreesen [moved to Silicon Valley](https://nymag.com/intelligencer/2014/10/marc-andreessen-in-conversation.html) in 1994, he felt like he’d already missed the tech boom, but ended up founding Netscape.
+- When Kevin Systrom and Mike Krieger started out, their original app was one of a throng of trendy [social, location sensitive, mobile](https://neilpatel.com/blog/solomo/) apps including GoWalla, Foursquare and Groupon, with Yelp an already established player, when they eventually landed on Instagram.
+- When Chad Hurley and Steve Chen made their own video sharing site, [they faced a crowd of existing media sharing apps](http://milesgrimshaw.com/sequoia-investment-memo/) including Dailymotion, Vimeo, Flickr, Webshots, Ofoto, Shutterfly, Snapfish, Ebaumsworld, etc, but of course YouTube eventually won out.
+
+The lesson is clear: it is normal to feel “late” to a Megatrend. Just looking out for Megatrends *at all* puts you ahead of the vast majority of the population who do not reflect on their place in history. Further, while first movers have an advantage, it is always more important to be the [last mover](https://techcrunch.com/2015/06/17/the-last-mover-advantage/) in a MegaTrend - those are the ones that end up counting.
