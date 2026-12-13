@@ -45,7 +45,7 @@ def check(name):
         if abs(se[key] - sz[key]) > max(2, se[key] * 0.05):
             problems.append(f"{key} differ: en={se[key]} zh={sz[key]}")
     if name != "51-bibliography.md":
-        for line in z.splitlines():
+        for line in re.sub(r"```.*?```", "", z, flags=re.S).splitlines():
             plain = re.sub(r"\]\([^)]*\)|<[^>]+>|`[^`]*`", "", line)
             if len(plain) > 200 and not re.search(r"[一-鿿]", plain):
                 problems.append(f"untranslated paragraph: {plain[:70]}...")
