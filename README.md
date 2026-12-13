@@ -96,6 +96,7 @@ Shawn "swyx" Wang 所著 *The Coding Career Handbook*（程式職涯手冊）的
 | `TRANSLATION_GUIDE.md` | 翻譯規範、用語表與章節標題對照 |
 | `scripts/epub_to_md.py` | 把官方 EPUB 拆成逐章 Markdown |
 | `scripts/check_translation.py` | 檢查譯文與原文的結構是否一致 |
+| `scripts/build_book.py` | 把譯文組成 EPUB 與可列印的 HTML |
 
 ## 參與校對
 
@@ -106,6 +107,20 @@ Shawn "swyx" Wang 所著 *The Coding Career Handbook*（程式職涯手冊）的
 ```bash
 python3 scripts/check_translation.py
 ```
+
+## 產生 EPUB 與 PDF
+
+需要 [uv](https://docs.astral.sh/uv/) 與 Google Chrome。成品會輸出到 `dist/`（不納入版本控制）。
+
+```bash
+uv run --with markdown-it-py --with ebooklib scripts/build_book.py
+```
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --generate-pdf-document-outline --print-to-pdf="$PWD/dist/the-coding-career-handbook-zh-TW.pdf" "file://$PWD/dist/book.html"
+```
+
+PDF 使用系統內建的中文字型（macOS 為蘋方）。
 
 ## 授權
 
