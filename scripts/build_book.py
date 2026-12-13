@@ -56,7 +56,10 @@ a { word-break: break-all; }
 .cover { height: 250mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
 .cover h1 { font-size: 2.6em; text-align: center; margin: 0 0 0.4em; }
 .cover .sub { font-size: 1.2em; color: #444; } .cover .author { margin-top: 3em; font-size: 1.3em; }
-.toc h2.part { font-size: 1.05em; margin: 1.2em 0 0.3em; } .toc ul { list-style: none; padding-left: 1em; margin: 0; }
+.toc h2.part { font-size: 1.05em; margin: 1.4em 0 0.3em; } .toc ul { list-style: none; padding-left: 1em; margin: 0; }
+.toc { text-align: left; } .toc li { margin: 0.25em 0; break-inside: avoid; } .toc > ul > li > a { font-weight: 600; }
+.toc ul.sub { columns: 2; column-gap: 2em; font-size: 0.9em; margin: 0.1em 0 0.5em; } .toc ul.sub li { margin: 0.1em 0; }
+.toc ul.sub a { color: #333; }
 .bibliography { font-size: 0.8em; text-align: left; }
 """
 
@@ -137,7 +140,13 @@ def build_print_html():
         for f in files:
             if lo <= int(f.name[:2]) <= hi:
                 title = chapter_title(f.read_text(encoding="utf-8"))
-                toc.append(f'<li><a href="#ch-{f.stem}">{html.escape(title)}</a></li>')
+                toc.append(f'<li><a href="#ch-{f.stem}">{html.escape(title)}</a>')
+                subs = [] if f.name.startswith("51-") else re.findall(
+                    r'<a id="([^"]+)"></a>\n\n## (.+)', f.read_text(encoding="utf-8"))
+                if subs:
+                    toc.append('<ul class="sub">' + "".join(
+                        f'<li><a href="#{i}">{html.escape(re.sub(r"[*_`]", "", s).strip())}</a></li>' for i, s in subs) + "</ul>")
+                toc.append("</li>")
                 extra = " bibliography" if f.name.startswith("51-") else ""
                 body.append(f'<section class="chapter{extra}" id="ch-{f.stem}">{render(f, "print")}</section>')
         toc.append("</ul>")
